@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeConnect Survey | CodingHQ</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #0b3c5d;
+    --accent: #f4b41a;
+    --bg-light: #f4f6f9;
+}
+
+body {
+    background: var(--bg-light);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 2.5rem 0;
+    border-bottom: 5px solid var(--accent);
+    text-align: center;
+}
+
+.header h1 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.header p {
+    opacity: 0.9;
+}
+
+/* Card */
+.survey-card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+}
+
+/* Section title */
+.section-title {
+    font-weight: 600;
+    color: var(--primary);
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 10px;
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+}
+
+.section-title i {
+    margin-right: 10px;
+    color: var(--accent);
+    font-size: 1.3rem;
+}
+
+/* Inputs */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(244,180,26,.25);
+}
+
+.btn-submit {
+    background: var(--primary);
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+}
+
+.btn-submit:hover {
+    background: #072a42;
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container">
+        <h1>CodingHQ – CodeConnect</h1>
+        <p>Community Engagement & Value Survey</p>
+    </div>
+</header>
+
+<!-- MAIN -->
+<div class="container my-5">
+<div class="row justify-content-center">
+<div class="col-lg-8">
+
+<div class="card survey-card">
+<div class="card-body p-4">
+
+<form onsubmit="sendToWhatsApp(); return false;">
+
+<!-- SECTION A -->
+<h5 class="section-title">
+<i class="bi bi-mortarboard-fill"></i>
+Survey A: Student Perspective
+</h5>
+
+<div class="mb-3">
+<label class="form-label">Are you currently looking for an internship or first junior role?</label>
+<select class="form-select" id="student_status" required>
+<option value="" disabled selected>Choose…</option>
+<option>Yes</option>
+<option>No</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Which skill are you currently lacking or want to improve?</label>
+<input type="text" class="form-control" id="skill_gap" placeholder="e.g. Backend, Cloud, DSA">
+</div>
+
+<div class="mb-3">
+<label class="form-label">#1 reason for attending a tech event</label>
+<select class="form-select" id="motivation">
+<option>Getting a job offer / referral</option>
+<option>Learning a specific tech stack</option>
+<option>Meeting other student developers</option>
+<option>Winning prizes / swag</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">How well do your studies prepare you for a top tech company? (1–10)</label>
+<input type="number" min="1" max="10" class="form-control" id="preparedness">
+</div>
+
+<!-- SECTION B -->
+<h5 class="section-title">
+<i class="bi bi-person-workspace"></i>
+Survey B: Senior Developer Perspective
+</h5>
+
+<div class="mb-3">
+<label class="form-label">What would make you attend a CodingHQ / CodeConnect event?</label>
+<select class="form-select" id="value_prop">
+<option>High-level technical networking (Architect level)</option>
+<option>Opportunity to recruit talent</option>
+<option>Public speaking / thought leadership</option>
+<option>Learning a tool or trend I can’t learn at work</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Would you mentor a student for 30 minutes?</label>
+<select class="form-select" id="mentorship">
+<option>Yes</option>
+<option>No</option>
+<option>Maybe</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">How frustrated are you with surface-level tech talks? (1–10)</label>
+<input type="number" min="1" max="10" class="form-control" id="frustration">
+</div>
+
+<div class="mb-3">
+<label class="form-label">What does a local competitor event do better than CodeConnect?</label>
+<textarea class="form-control" rows="2" id="competition"></textarea>
+</div>
+
+<div class="mb-3">
+<label class="form-label">
+One thing you learned at CodeConnect 2025 that you actually used
+</label>
+<textarea class="form-control" rows="2" id="takeaway"></textarea>
+</div>
+
+<!-- SUBMIT -->
+<div class="d-grid mt-4">
+<button class="btn btn-submit">
+<i class="bi bi-whatsapp me-2"></i>
+Submit via WhatsApp
+</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+<div class="text-center mt-4 text-muted small">
+©
